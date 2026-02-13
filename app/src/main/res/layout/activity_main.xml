@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvTituloInput"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Equipos de Futbol"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <EditText
+            android:id="@+id/etEquipoA"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Nombre del Equipo A"
+            android:layout_marginTop="10dp"
+            app:layout_constraintEnd_toStartOf="@+id/etGolesA"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvTituloInput"
+            android:layout_marginEnd="10dp"/>
+
+        <EditText
+            android:id="@+id/etGolesA"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:hint="No. goles"
+            android:inputType="number"
+            app:layout_constraintBottom_toBottomOf="@+id/etEquipoA"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/etEquipoA" />
+
+        <EditText
+            android:id="@+id/etEquipoB"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Nombre del Equipo B"
+            android:layout_marginTop="10dp"
+            app:layout_constraintEnd_toStartOf="@+id/etGolesB"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/etEquipoA"
+            android:layout_marginEnd="10dp"/>
+
+        <EditText
+            android:id="@+id/etGolesB"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:hint="No. goles"
+            android:inputType="number"
+            app:layout_constraintBottom_toBottomOf="@+id/etEquipoB"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/etEquipoB" />
+
+        <Button
+            android:id="@+id/btnGrabar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#00897B"
+            android:text="Grabar Nombre del Equipo/Empate"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/etEquipoB" />
+
+        <TextView
+            android:id="@+id/tvTituloOutput"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:text="Presentar Resultados desde la BD"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnGrabar" />
+
+        <TextView
+            android:id="@+id/tvResultadosBD"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="#E0E0E0"
+            android:padding="15dp"
+            android:text="Esperando datos..."
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.5"
+            tools:layout_editor_absoluteX="20dp" />
+
+        <androidx.constraintlayout.widget.Guideline android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <androidx.constraintlayout.widget.Guideline android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
